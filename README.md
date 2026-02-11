@@ -115,7 +115,7 @@ WebSocket event → main client → SQLite write → event delta to renderer →
 - Add e2e smoke test (Playwright) for startup + seed + live updates
 
 ## Project Team
-Name : Isaac Kirui Parikacha
-Role: Programmer and Software Engineer
-Contact details: +254708541280
-Email address: parikachaisaackirui@gmail.com
+- Name : Isaac Kirui Parikacha
+- Role: Programmer and Software Engineer
+- Contact details: +254708541280
+- Email address: parikachaisaackirui@gmail.com
